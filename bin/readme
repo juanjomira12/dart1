@@ -1,0 +1,62 @@
+# Actividad 1 - Algoritmos en Dart
+
+## Nombre del aprendiz
+
+**Juan Jose Mira**
+
+## Número de ficha
+
+3256538
+
+## Programa de formación
+
+Análisis y Desarrollo de Software (ADSO)
+
+## Descripción del proyecto
+
+Este proyecto consiste en desarrollar un programa básico en el lenguaje Dart que permita registrar la información de un aprendiz, calcular el promedio de tres notas y realizar diferentes validaciones como determinar si aprobó, si es mayor de edad, si está activo, si puede continuar con el proceso de formación y si requiere apoyo.
+
+## Objetivo de la actividad
+
+Aplicar los conceptos básicos del lenguaje Dart mediante el uso de variables, tipos de datos, operadores, comentarios y estructuras de control para desarrollar un programa funcional de consola.
+
+## Temas trabajados
+
+* Variables (`var`, `final` y `const`)
+* Tipos de datos (`String`, `int`, `double` y `bool`)
+* Operadores aritméticos
+* Operadores relacionales
+* Operadores lógicos
+* Comentarios en Dart
+* Impresión de resultados con `print()`
+
+## Instrucciones para ejecutar el programa
+
+1. Abrir el proyecto en Visual Studio Code.
+2. Abrir el archivo `bin/main.dart`.
+3. Ejecutar el programa presionando **F5** o desde la terminal con:
+
+```bash
+dart run
+```
+
+4. Verificar los resultados mostrados en la consola.
+
+
+## Preguntas de reflexión
+
+### ¿Qué aprendí?
+
+Aprendí a crear un programa básico en Dart utilizando variables, operadores, comentarios y estructuras de control para resolver un problema sencillo.
+
+### ¿Qué dificultad tuve?
+
+La principal dificultad fue comprender la sintaxis de Dart y la forma correcta de declarar variables y mostrar información en consola.
+
+### ¿Cómo solucioné las dificultades?
+
+Consulté la documentación, revisé ejemplos y corregí los errores encontrados durante la programación.
+
+## Conclusión
+
+Esta actividad permitió comprender los fundamentos del lenguaje Dart y reforzar conceptos básicos de programación que serán útiles para el desarrollo de aplicaciones más complejas en el futuro.
